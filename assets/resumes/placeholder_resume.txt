@@ -1,0 +1,14 @@
+=========================================================
+THANIKAVEL DD - RESUME PLACEHOLDER
+=========================================================
+
+To make the "Download Resume" link work:
+1. Export your resume as a PDF file named "Thanikavel_DD_Resume.pdf".
+2. Save that PDF file directly into this folder:
+   C:\Users\ThanikavelDD\.gemini\antigravity-ide\scratch\portfolio\assets\resumes\
+
+The HTML link in the website points to:
+   assets/resumes/Thanikavel_DD_Resume.pdf
+
+Once you place your file here, visitors will be able to download your actual resume when clicking the button.
+=========================================================

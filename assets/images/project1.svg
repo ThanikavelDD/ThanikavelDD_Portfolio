@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <rect width="600" height="400" fill="#F8FAFC" rx="12"/>
+  <rect x="20" y="20" width="560" height="360" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  
+  <!-- Grid Background Lines for Tech Feel -->
+  <path d="M 20 80 L 580 80 M 20 140 L 580 140 M 20 200 L 580 200 M 20 260 L 580 260 M 20 320 L 580 320" stroke="#F1F5F9" stroke-width="1"/>
+  <path d="M 120 20 L 120 380 M 240 20 L 240 380 M 360 20 L 360 380 M 480 20 L 480 380" stroke="#F1F5F9" stroke-width="1"/>
+
+  <!-- Title / Header -->
+  <text x="40" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">Amazon Financial Reconciliation</text>
+  <rect x="440" y="32" width="120" height="26" rx="13" fill="#E0F2FE" />
+  <text x="500" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">AWS ARCHITECTURE</text>
+
+  <!-- Flow Diagrams / Architecture Blocks -->
+  <!-- SP-API -->
+  <rect x="40" y="110" width="120" height="70" rx="8" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+  <text x="100" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#166534" text-anchor="middle">Amazon SP-API</text>
+  <text x="100" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#15803D" text-anchor="middle">Settlement &amp; Fees Data</text>
+
+  <!-- Connection Arrow 1 -->
+  <path d="M 160 145 L 220 145" fill="none" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- AWS Lambda/Processing -->
+  <rect x="220" y="110" width="120" height="70" rx="8" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.5"/>
+  <text x="280" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9A3412" text-anchor="middle">AWS Lambda</text>
+  <text x="280" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#C2410C" text-anchor="middle">Reconciliation Engine</text>
+
+  <!-- Connection Arrow 2 -->
+  <path d="M 340 145 L 400 145" fill="none" stroke="#94A3B8" stroke-width="2"/>
+
+  <!-- Databases/Storage -->
+  <rect x="400" y="110" width="160" height="70" rx="8" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="480" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">Data Store / DB</text>
+  <text x="480" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="middle">Reconciled Transactions</text>
+
+  <!-- Connection Downward Arrow -->
+  <path d="M 480 180 L 480 230" fill="none" stroke="#94A3B8" stroke-width="2"/>
+
+  <!-- Dashboard Section -->
+  <!-- Financial Reports Analytics -->
+  <rect x="40" y="230" width="520" height="120" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  
+  <!-- Small Card 1 inside dashboard -->
+  <rect x="60" y="250" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="75" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Settlement Reconciled</text>
+  <text x="75" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">99.8%</text>
+
+  <!-- Small Card 2 inside dashboard -->
+  <rect x="205" y="250" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="220" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Discrepancies Found</text>
+  <text x="220" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#EF4444">0.2%</text>
+
+  <!-- Small Chart Mockup inside dashboard -->
+  <rect x="350" y="250" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="365" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Profitability Trend</text>
+  
+  <!-- Mini Bar Chart -->
+  <rect x="365" y="285" width="20" height="35" rx="2" fill="#3B82F6"/>
+  <rect x="395" y="278" width="20" height="42" rx="2" fill="#3B82F6"/>
+  <rect x="425" y="292" width="20" height="28" rx="2" fill="#3B82F6"/>
+  <rect x="455" y="282" width="20" height="38" rx="2" fill="#10B981"/>
+  <rect x="485" y="275" width="20" height="45" rx="2" fill="#10B981"/>
+  <rect x="515" y="270" width="15" height="50" rx="2" fill="#10B981"/>
+
+  <!-- Markers -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+</svg>
